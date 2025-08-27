@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nosso Mundinho</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background: black;
+      color: white;
+      overflow-x: hidden;
+    }
+    header {
+      text-align: center;
+      padding: 20px;
+      background: linear-gradient(90deg, #3a0ca3, #7209b7);
+      box-shadow: 0 0 20px #7209b7;
+    }
+    nav {
+      margin-top: 15px;
+    }
+    nav button {
+      background: #7209b7;
+      border: none;
+      padding: 10px 20px;
+      margin: 5px;
+      border-radius: 10px;
+      cursor: pointer;
+      color: white;
+      font-weight: bold;
+      transition: transform 0.2s, background 0.3s;
+    }
+    nav button:hover {
+      transform: scale(1.1);
+      background: #a349d9;
+    }
+    .section {
+      display: none;
+      padding: 40px;
+      text-align: center;
+      animation: fadeIn 0.8s;
+    }
+    .active {
+      display: block;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    .stars {
+      position: fixed;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 0;
+      background: transparent url('https://www.transparenttextures.com/patterns/stardust.png') repeat;
+      z-index: -1;
+    }
+    .kitkat {
+      position: fixed;
+      top: -50px;
+      font-size: 20px;
+      animation: fall 3s linear forwards;
+    }
+    @keyframes fall {
+      to {
+        transform: translateY(100vh);
+      }
+    }
+
+   
+    .galeria {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+      margin-top: 20px;
+    }
+    .item {
+      width: 45%;
+      background: #1a1a1a;
+      padding: 10px;
+      box-shadow: 0 0 5px rgba(255,255,255,0.2);
+      border-radius: 8px;
+      box-sizing: border-box;
+      margin-bottom: 20px;
+    }
+    .item img {
+      width: 100%;
+      height: auto;
+      border-radius: 5px;
+    }
+    .comentario {
+      margin-top: 10px;
+      min-height: 40px;
+      border-top: 1px solid #444;
+      padding-top: 5px;
+      font-size: 14px;
+      color: #ddd;
+    }
+    @media (max-width: 600px) {
+      .item {
+        width: 100%;
+      }
+    }
+#despedida .item {
+  width: min(900px, 95%);  
+  margin: 20px auto;      
+  padding: 0;
+  background: none;
+  box-shadow: none;
+  display: block;         
+}
+
+#despedida .item img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 auto;         
+  border-radius: 10px;
+}
+#historia .item {
+  width: min(900px, 95%);  
+  margin: 20px auto;      
+  padding: 0;
+  background: none;
+  box-shadow: none;
+  display: block;         
+}
+
+#historia .item img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 auto;         
+  border-radius: 10px;
+}
+  </style>
+</head>
+<body>
+  <div class="stars"></div>
+  <header>
+    <h1>Laura Lilo Nenê Julia Araujo</h1>
+    <nav>
+      <button onclick="showSection('historia')">Nossa História</button>
+      <button onclick="showSection('inicio')">Galeria</button>
+      <button onclick="showSection('despedida')">Despedida</button>
+    </nav>
+  </header>
+  <main>
+    <div id="inicio" class="section active">
+      <h2>Bem-vinda, minha pequena, à nossa galeria</h2>
+      <p>Durante esses 6 meses, tivemos diversos momentos maravilhosos juntos, na verdade, pra mim, todos os momentos ao seu lado foram maravilhosos, e alguns deles nós tivemos a oportunidade de eternizar em imagens.</p>
+      
+      
+      <div class="galeria">
+        <div class="item"><img src="mental.jpg"alt="Imagem 1"><div class="comentario">Cada vez que você me mandava um beijinho mental, eu me sentia assim</div></div>
+        <div class="item"><img src="figurinha.jpg"><div class="comentario">Essa cara já era caracteristica sua, e eu amava sempre que você fazia esse biquinho</div></div>
+        <div class="item"><img src="seria.jpg"><div class="comentario">Eita como ela é seria</div></div>
+        <div class="item"><img src="nenem.jpg" alt="Imagem 4"><div class="comentario">Brincadeeeeira, é nenê</div></div>
+        <div class="item"><img src="triceps.jpg"><div class="comentario">Diz não gostar de academia, mas esse triceps gigante veio de onde?</div></div>
+        <div class="item"><img src="princesa.jpg" alt="Imagem 6"><div class="comentario">Sempre disse que amo esse seu jeitinho de princesa</div></div>
+        <div class="item"><img src="prince.jpg" alt="Imagem 7"><div class="comentario">Minha Princesinhaa</div></div>
+        <div class="item"><img src="diva.jpg" alt="Imagem 9"><div class="comentario">Que divonicah</div></div>
+        <div class="item"><img src="sorriso.jpg" alt="Imagem 10"><div class="comentario">O que esse sorriso meche comigo não ta escrito</div></div>
+        <div class="item"><img src="flor1.jpg" alt="Imagem 11"><div class="comentario">Uma vez eu disse pra você que gostava dessa flor</div></div>
+        <div class="item"><img src="flor2.jpg"><div class="comentario">E então você mandava varias fotos pra mim, sempre que a via</div></div>
+        <div class="item"><img src="flor3.jpg" alt="Imagem 13"><div class="comentario">Eu amo esse seu jeito de ser atenciosa</div></div>
+        <div class="item"><img src="marca.jpg" alt="Imagem 14"><div class="comentario">Faça questão de que nosso amor fique marcado em toda parte, para que todos saibam, EU TE AMO</div></div>
+        <div class="item"><img src="unha.jpg" alt="Imagem 15"><div class="comentario">E essa unha aqui em?!</div></div>
+        <div class="item"><img src="universo.jpg" alt="Imagem 16"><div class="comentario">Eu sou apaixonado por você, em todas as versões</div></div>
+        <div class="item"><img src="olho2.png" alt="Imagem 17"><div class="comentario">E o que dizer dos seus olhos</div></div>
+        <div class="item"><img src="olho1.png" alt="Imagem 18"><div class="comentario">Esses malditos olhos</div></div>
+        <div class="item"><img src="olho3.png" alt="Imagem 19"><div class="comentario">Nem o Sol brilha como eles</div></div>
+        <div class="item"><img src="nescau.jpg" alt="Imagem 21"><div class="comentario">E a nossa eterna briga</div></div>
+        <div class="item"><img src="toddy.jpg" alt="Imagem 22"><div class="comentario">Entre Nescau e Toddy</div></div>
+        <div class="item"><img src="adormecida.jpg" alt="Imagem 23"><div class="comentario">Bela Adormecida</div></div>
+        <div class="item"><img src="nene.jpg" alt="Imagem 24"><div class="comentario">Iti nenê</div></div>
+        <div class="item"><img src="rimel.jpg" alt="Imagem 25"><div class="comentario">Você e rimel só não combinam mais do que EU e você (não que você precise dele)</div></div>
+        <div class="item"><img src="reuniao.jpg" alt="Imagem 26"><div class="comentario">A primeira reunião que passamos juntos</div></div>
+        <div class="item"><img src="coraçao.jpg" alt="Imagem 27"><div class="comentario">Eu INDIGNADO sem conseguir ver o maldito coração que você tanto falava</div></div>
+        <div class="item"><img src="teatro.jpg" alt="Imagem 28"><div class="comentario">Você toda caracterisada pra atuar, como você tanto gosta</div></div>
+        <div class="item"><img src="traquina.jpg" alt="Imagem 29"><div class="comentario">Olha essa carinha de menina traquina, que gracinhaaa</div></div>
+        <div class="item"><img src="sortee.jpg" alt="Imagem 30"><div class="comentario">Eu tenho sorte de ter uma garota tão linda assim</div></div>
+        <div class="item"><img src="parte1.jpg" alt="Imagem 31"><div class="comentario">Eu prontinho para admirar a sua parte</div></div>
+        <div class="item"><img src="jaura.jpg" alt="Imagem 32"><div class="comentario">JAURIA LURIAAAAAAAAA</div></div>
+        <div class="item"><img src="banco1.jpg" alt="Imagem 33"><div class="comentario">O Congresso foi ainda mais incrivel, porque foi ao seu lado</div></div>
+        <div class="item"><img src="bobao.jpg" alt="Imagem 34"><div class="comentario">Nois de cabeção</div></div>
+        <div class="item"><img src="lindos.jpg" alt="Imagem 35"><Mas class="comentario">Mas agora, dizer que não somos um casal lindo é brincadeira</div></div>
+        <div class="item"><img src="veia.jpg" alt="Imagem 36"><div class="comentario">Ta parecendo uma idosa tirando foto com planta, mas uma idosa bem linda, diga-se de passagem</div></div>
+        <div class="item"><img src="risada.jpg" alt="Imagem 37"><div class="comentario">Amo falar essas besteiras pra te fazer rir</div></div>
+        <div class="item"><img src="distraida.jpg" alt="Imagem 38"><div class="comentario">Até distraida é linda</div></div>
+        <div class="item"><img src="musa.jpg" alt="Imagem 39"><div class="comentario">Eu amo te admirar, você é minha musa inspiração</div></div>
+        <div class="item"><img src="vergonha.jpg" alt="Imagem 40"><div class="comentario">Nem adianta sair com vergonha, gatinha</div></div>
+        <div class="item"><img src="banco2.jpg" alt="Imagem 41"><div class="comentario">Nem parece né?</div></div>
+        <div class="item"><img src="lado.jpg" alt="Imagem 42"><div class="comentario">Mas sempre que eu to ao seu lado</div></div>
+        <div class="item"><img src="explodindo.jpg" alt="Imagem 43"><div class="comentario">Eu to EXPLODINDO de felicidade</div></div>
+        <div class="item"><img src="parte2.jpg" alt="Imagem 44"><div class="comentario">Eu morrendo de orgulho te vendo la em cima, ainda mais com esse seu sorrisinho, não podia estar mais feliz</div></div>
+        <div class="item"><img src="motinha.jpg" alt="Imagem 45"><div class="comentario">Minha motinha envenenada</div></div>
+        <div class="item"><img src="casado.jpg" alt="Imagem 46"><div class="comentario">Aqui tivemos uma pequena ideia de como vai ser quando finalmente tivermos nossa casinha</div></div>
+        <div class="item"><img src="te.jpg" alt="Imagem 47"><div class="comentario">Tudo isso é só uma forma de te dizer</div></div>
+        <div class="item"><img src="amo.jpg" alt="Imagem 48"><div class="comentario">Eu te amo</div></div>
+      </div>
+    </div>
+
+    <div id="historia" class="section">
+      <h2>Nosso Mundinho</h2>
+      <p>Estamos juntos desde 23/02, dividindo risadas, sonhos e momentos únicos até o 25/08 Mas por mim, durava toda eternidade. Cada detalhe é inesquecível: nossos apelidos, nossos desejos para o futuro, e o amor, que da minha parte, cresce a cada dia. Então vim falar um pouquinho do que tem aqui no nosso mundinho. Para uma menina feita de unhas grandes, pele marrom bombom, gloss, rimel, música, um sorriso perfeito e teatro, não podiam faltar algumas coisas, por isso, que aqui tem uma CAIXONA de música, porque música não pode faltar pra gente. Mas eu também vou levar dois microfones, porque quando a gente enjoar de música, com sua bela voz, você pode cantar, dela eu não enjoo nunca. E o outro microfone, bem, entre risos e desafinos, eu tento acompanhar (E falho miseravelmente). Ah, e claro, no NOSSO mundinho, as coisas funcionam um pouquinho diferentes, por exemplo, aqui chove…. KITKAT. O que? Não acredita? Segura a tecla “K” que você vai ver. E aqui também, o amor está no ar, se quiser ver, só clicar em qualquer canto da tela, quando parar de sair coração, é porque meu amor por você acabou…😔(spoiler, nunca para de sair coração, Nyehehehehe😈). Aqui também não pode faltar praias, para você mostrar às ondas o que são curvas lindas de verdade, enquanto bronzeia sua pele (e eu fico admirando a beldade que está na minha frente HOHOHO). Também tem que ter Doritos e Coquinha pra mim e Ruffles e Sprite pra você, para comermos enquanto assistimos um filme de suspense deitados juntinhos. Durante esses 180 dias, diversos apelidos foram surgindo. “nenê”, “nem”, “cachinhos”, “Lilo” e claro, o melhor, “Lord destruidor, ceifador das almas dos caídos, lamentador do sofrimento eterno e governador do submundo”. Você sempre foi muito atenciosa, e carinhosa, sempre admirei muito isso em você, o jeito que você fazia as coisas com tanto carinho e atenção, ver você querendo se tornar melhor, e se empenhando nisso, nada me dá mais orgulho. Você é a mais brilhante das estrelas nos céus, e até nossa amada lua teria inveja do seu brilho Nosso maior sonho era formar uma família, uma linda família, com o Killua, a máquina que nós chamaremos de filho. Moleque ia ser famoso na escola, ia ter o estilo do pai (ou seja, ia ser praticamente um modelo), minha lábia para conseguir colar em qualquer pessoa, o molho já vem de fábrica, ia ser shapado porque eu ia treinar desde criança e ainda ia meter dança e jogar bola. E a princesa da Analua, que teria sua voz angelical, seus olhos que contêm constelações, E SERIA CELIBATÁRIA!!! Passariamos nossos domingos na praia em família, ou comigo te ensinando a tocar um instrumento enquanto as crianças correm pela sala. Poderia não ser a melhor família, mas tenho certeza de uma coisa, amor não ia faltar, até porque, meu amor por você se estenderia a eles, e meu amor por você, “não tem jeito, é imortal”</p>
+       <div class="historia">
+    <div class="item">
+      <img src="flor1.jpg" alt="">
+    </div>
+  </div>
+</div>
+    </div>
+    <div id="despedida" class="section">
+      <h2>Despedida(?)</h2>
+      <p>25/08. Essa foi a data que meu sonho se despedaçou, foi quando descobri que não estaríamos mais juntos, que nossos sonhos seriam descontinuados e que tudo que planejamos, nunca se realizaria. Eu pensei muitas vezes, mesmo tendo só dois dias, em te mandar diversas mensagens, eu não sei como você está se sentindo, mas, eu sinto que uma parte minha foi levada de mim, a parte mais bonita que eu tinha. Mas independente de qualquer coisa eu não me arrependo de nada. Eu nunca fui lá a pessoa mais feliz do mundo, mas você fez tudo ter cor, ter gosto, toda manhã ter um motivo lindo para se acordar e se viver, meus sorrisos nunca foram tão verdadeiros quanto foram ao seu lado. Alguns “danos” vão continuar, como o fato da galera de Everton não ir mais com a minha cara. Mas eu faria tudo isso de novo por você, viveria tudo isso mesmo sabendo do final só pra estar com você. Porque foram nesses seis meses que eu comecei a viver, sem sentir que o corpo em que eu nasci não passava de uma prisão de sofrimento. Talvez eu não esteja mais aqui pra você, mas por favor, seja feliz, realize nossos sonhos. Se fizer isso, pra mim já será o suficiente. Por mais que o motivo do nosso afastamento para mim tenha sido sem sentido e tenha me magoado muito, eu nunca vou guardar rancor de você, porque você é uma garota incrível e eu confio em você. Não disse isso antes porque se falasse isso, talvez meu amor virasse algo ruim pra você e não quero mancha-lo te trazendo um momento de culpa. Como eu disse ontem 26/08 isso tudo pra mim ainda é como um pesadelo, que eu rezo todo dia pra acordar dele. Mas tá começando a parecer real, e eu odeio essa ideia. Sempre fico pensando em como podíamos ficar juntos de novo, mas não sei se é possível. Eu acho que a culpa foi minha no fim… Mas independente de culpa, só somos duas crianças, que ainda não entendem a vida. Eu queria ter conseguido mostrar pra você, que eu sabia como era não ser cuidado, e poder fornecer isso pra você, ser alguém com quem você teria uma conexão especial. Mas se eu consegui, sinceramente eu não sei. O mundo aos poucos tá perdendo a cor de novo. Mas se eu ainda puder pedir algo, só peço que o que você tenha sentido por mim não tenha sido só fruto da minha imaginação. Eu acho que eu podia ter feito mais. Mas muito obrigado, eu gostei, me diverti muito, mas eu acho que não fui capaz de ser o que você queria. Eu quero que você viva, aproveite cada dia, realize seus sonhos, eu tenho só mais esse pedido, até que um dia, por fim, eu talvez seja esquecido mas estaria realizado, pois mesmo sem ser um anjo, eu estive no paraíso por seis meses inteiros. Eu daria tudo em troca, pra te ter de volta, saiba que você viverá sempre em mim, eu prometo pra você. Enquanto eu estiver vivo, nosso amor nunca vai morrer. Eu tô me sentindo que nem você naquele dia, eu to 🥀. Bem, acho que já tivemos cachinhos até demais né? Isso pode ser patético, mas se você mudar de opinião no próximo mês, volta pra mim, por favor. Como disse sua mãe, eu amava a ideia de ter você na minha humilde família. Caso não, mesmo com a distância, você viverá para sempre em meu coração, eu te amo mil milhões, Senhora cachinhos.💜 (Eu to te devendo isso a uns meses, mas eu nunca esqueci, só não tinha terminado👇🏽) </p>
+      <div class="despedida">
+    <div class="item">
+      <img src="desenho.jpg" alt="Minha Eterna Pequena 💜">
+    </div>
+  </div>
+</div>
+    </div>
+  </main>
+ 
+
+  <script>
+    function showSection(id) {
+      document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+    }
+    document.addEventListener('keydown', function(e) {
+      if (e.key.toLowerCase() === 'k') {
+        let kitkat = document.createElement('div');
+        kitkat.className = 'kitkat';
+        kitkat.innerText = '🍫';
+        kitkat.style.left = Math.random() * window.innerWidth + 'px';
+        document.body.appendChild(kitkat);
+        setTimeout(() => kitkat.remove(), 3000);
+      }
+    });
+    document.addEventListener("click", function(e) {
+      createHeart(e.clientX, e.clientY);
+    });
+
+    function createHeart(x, y) {
+      const heart = document.createElement("div");
+      heart.innerHTML = "💜";
+      heart.style.position = "fixed";
+      heart.style.left = x + "px";
+      heart.style.top = y + "px";
+      heart.style.transform = "translate(-50%, -50%)";
+      heart.style.fontSize = "24px";
+      heart.style.pointerEvents = "none";
+      heart.style.animation = "floatUp 1s ease forwards";
+
+      document.body.appendChild(heart);
+
+      setTimeout(() => {
+        heart.remove();
+      }, 1000);
+    }
+
+    const style = document.createElement("style");
+    style.innerHTML = `
+      @keyframes floatUp {
+        from {
+          opacity: 1;
+          transform: translate(-50%, -50%) scale(1);
+        }
+        to {
+          opacity: 0;
+          transform: translate(-50%, -150%) scale(1.5);
+        }
+      }
+    `;
+    document.head.appendChild(style);
+  </script>
+</body>
+</html>
